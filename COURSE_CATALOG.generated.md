@@ -1,6 +1,6 @@
 # CoursIA Notebook Catalog
 
-Generated: 2026-12-11 20:01
+Generated: 2026-12-12 18:51
 Total notebooks: 561
 
 ## Status Summary
